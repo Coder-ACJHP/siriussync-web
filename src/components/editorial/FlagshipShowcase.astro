@@ -11,6 +11,8 @@ const t = {
     headline: 'Selected works and production software.',
     desc: 'Thoughtfully engineered solutions for desktop and mobile, built for real users and mission-critical workflows.',
     caseStudyBtn: 'View Project Details →',
+    changelogBtn: 'Changelog v1.5.5',
+    siriusSyncPlatform: 'macOS & Windows Cross-Platform',
     siriusSyncTitle: 'SiriusSync ITS — Next-Generation Desktop ERP',
     siriusSyncTag: 'DESKTOP ERP • v1.5.5',
     siriusSyncDesc:
@@ -26,6 +28,8 @@ const t = {
     headline: 'Geliştirdiğim seçkin projeler ve yazılımlar.',
     desc: 'Kullanıcı odaklı, dayanıklı ve gerçek dünya iş akışları için özenle tasarladığım masaüstü ve mobil sistemler.',
     caseStudyBtn: 'Proje Detaylarını İncele →',
+    changelogBtn: 'Sürüm Notları v1.5.5',
+    siriusSyncPlatform: 'macOS & Windows Çapraz Platform',
     siriusSyncTitle: 'SiriusSync ITS — Yeni Nesil Masaüstü ERP',
     siriusSyncTag: 'MASAÜSTÜ ERP • v1.5.5 CANLI',
     siriusSyncDesc:
@@ -68,7 +72,7 @@ const standbyLink = lang === 'en' ? '/works/standby' : '/tr/works/standby';
               {t.siriusSyncTag}
             </span>
             <span class="text-xs font-mono text-cyan-400">
-              macOS & Windows Cross-Platform
+              {t.siriusSyncPlatform}
             </span>
           </div>
 
@@ -98,9 +102,10 @@ const standbyLink = lang === 'en' ? '/works/standby' : '/tr/works/standby';
             <a
               href="/projects/siriussync/docs/change-log.html"
               target="_blank"
+              rel="noopener noreferrer"
               class="inline-flex items-center gap-2 px-5 py-3 rounded-full text-xs font-mono uppercase tracking-wider border border-zinc-700 text-zinc-300 hover:text-white hover:border-zinc-500 transition-colors"
             >
-              <span>Changelog v1.5.5</span>
+              <span>{t.changelogBtn}</span>
             </a>
           </div>
         </div>

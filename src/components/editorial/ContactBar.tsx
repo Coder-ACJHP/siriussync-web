@@ -24,6 +24,10 @@ export default function ContactBar({ lang = 'en' }: ContactBarProps) {
       scheduleBtn: 'Send Email',
       status: 'AVAILABLE FOR CONTRACT & FREELANCE PROJECTS',
       verifiedAccounts: 'VERIFIED CREDENTIALS & PROFILES',
+      directInbox: 'Direct Engineering Inbox',
+      githubDesc: 'Open Source & Projects',
+      bionlukDesc: 'Senior iOS Engineer',
+      linkedinDesc: 'Senior iOS Engineer',
     },
     tr: {
       headline: 'Fikirlerinizi güvenilir yazılım çözümlerine dönüştürelim.',
@@ -33,6 +37,10 @@ export default function ContactBar({ lang = 'en' }: ContactBarProps) {
       scheduleBtn: 'E-posta Gönder',
       status: 'YENİ PROJELER & İŞ BİRLİKLERİ İÇİN UYGUN',
       verifiedAccounts: 'DOĞRULANMIŞ HESAPLAR & PROFİLLER',
+      directInbox: 'Doğrudan İletişim',
+      githubDesc: 'Açık Kaynak & Projeler',
+      bionlukDesc: 'Kıdemli iOS Mühendisi',
+      linkedinDesc: 'Kıdemli iOS Mühendisi',
     },
   }[lang];
 
@@ -62,7 +70,7 @@ export default function ContactBar({ lang = 'en' }: ContactBarProps) {
             </div>
             <div>
               <span className="text-xs font-mono uppercase tracking-widest text-blue-400 font-bold block mb-1">
-                Direct Engineering Inbox
+                {t.directInbox}
               </span>
               <span className="text-xl sm:text-2xl font-mono text-white tracking-tight font-bold">
                 {email}
@@ -120,7 +128,7 @@ export default function ContactBar({ lang = 'en' }: ContactBarProps) {
                   Coder ACJHP
                 </div>
                 <div className="text-xs text-zinc-400 mt-1 font-mono">
-                  Open Source & Projeler
+                  {t.githubDesc}
                 </div>
               </div>
             </a>
@@ -141,7 +149,7 @@ export default function ContactBar({ lang = 'en' }: ContactBarProps) {
                   Coder ACJHP
                 </div>
                 <div className="text-xs text-zinc-400 mt-1 font-mono">
-                  Kıdemli Yazılım Mühendisi
+                  {t.bionlukDesc}
                 </div>
               </div>
             </a>
@@ -162,7 +170,7 @@ export default function ContactBar({ lang = 'en' }: ContactBarProps) {
                   Coder ACJHP
                 </div>
                 <div className="text-xs text-zinc-400 mt-1 font-mono">
-                  Senior Software Engineer
+                  {t.linkedinDesc}
                 </div>
               </div>
             </a>
