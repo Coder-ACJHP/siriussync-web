@@ -142,31 +142,60 @@ const carouselImages = [
         </section>
 
         <!-- CTA Section -->
-        <section class="border-t border-zinc-800 pt-12 pb-8">
-          <div class="p-8 md:p-12 rounded-3xl border border-blue-500/25 bg-gradient-to-r from-[#0d1627] via-[#090d16] to-[#07090e] flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-            <div class="space-y-3">
-              <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-bold block">
-                APP STORE PUBLICATION
-              </span>
-              <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-                Experience StandBy Clock on iOS & iPadOS
-              </h3>
-              <p class="text-xs sm:text-sm text-zinc-300 font-normal max-w-xl">
-                One-time purchase ($1.99) with no recurring subscriptions or tracking. Compatible with iPhone and iPad running iOS 17.0 or later.
-              </p>
-            </div>
+<section class="border-t border-zinc-800 pt-12 pb-8">
+  <div class="p-8 md:p-12 rounded-3xl border border-blue-500/25 bg-gradient-to-r from-[#0d1627] via-[#090d16] to-[#07090e] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+    <div class="space-y-3">
+      <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-bold block">
+        NOW AVAILABLE
+      </span>
+      <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+        Experience StandBy Clock on iOS & Android
+      </h3>
+      <p class="text-xs sm:text-sm text-zinc-300 font-normal max-w-xl">
+        One-time purchase with no recurring subscriptions or tracking. Compatible with iPhone and iPad running iOS 15.0 or later, and available on Google Play for Android 8.0 and later.
+      </p>
+    </div>
 
-            <a
-              href="https://apps.apple.com/us/app/standby-clock-night-display/id6766165559"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-xs font-mono uppercase tracking-wider bg-blue-600 hover:bg-blue-500 text-white shadow-lg shadow-blue-600/30 transition-all font-bold shrink-0"
-            >
-              <span>View on App Store</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </a>
-          </div>
-        </section>
+    <div class="flex flex-col sm:flex-row gap-3 shrink-0">
+      <!-- App Store -->
+      <a
+        href="https://apps.apple.com/us/app/standby-clock-night-display/id6766165559"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Download StandBy Clock on the App Store"
+        class="group inline-flex items-center gap-3 px-5 py-2.5 rounded-xl bg-black border border-zinc-600 hover:border-zinc-300 hover:bg-zinc-950 transition-all shadow-lg shadow-black/40"
+      >
+        <svg class="w-7 h-7 text-white shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/>
+        </svg>
+        <span class="flex flex-col leading-none text-left">
+          <span class="text-[10px] text-zinc-300 font-normal tracking-wide">Download on the</span>
+          <span class="text-xl font-semibold text-white -mt-px">App Store</span>
+        </span>
+      </a>
+
+      <!-- Google Play -->
+      <a
+        href="https://play.google.com/store/apps/details?id=com.coder.standbyclock"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Get StandBy Clock on Google Play"
+        class="group inline-flex items-center gap-3 px-5 py-2.5 rounded-xl bg-black border border-zinc-600 hover:border-zinc-300 hover:bg-zinc-950 transition-all shadow-lg shadow-black/40"
+      >
+        <svg class="w-7 h-7 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+          <polygon points="3.5,2 3.5,22 13.5,12" fill="#00A0FF"/>
+          <polygon points="3.5,2 13.5,12 16.8,8.7" fill="#00E676"/>
+          <polygon points="3.5,22 13.5,12 16.8,15.3" fill="#F43F5E"/>
+          <polygon points="16.8,8.7 21,12 16.8,15.3 13.5,12" fill="#FFC107"/>
+        </svg>
+        <span class="flex flex-col leading-none text-left">
+          <span class="text-[10px] text-zinc-300 font-normal tracking-wide uppercase">Get it on</span>
+          <span class="text-xl font-semibold text-white -mt-px">Google Play</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
       </div>
     </div>
   </main>
